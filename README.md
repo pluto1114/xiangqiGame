@@ -1,75 +1,75 @@
-# Chinese Chess (Xiangqi) - AI Powered
+# 中国象棋 (Xiangqi) - AI 对战版
 
-A modern Chinese Chess game built with Python and Pygame, featuring a powerful AI opponent, smooth animations, and a polished user interface.
+这是一个使用 Python 和 Pygame 开发的现代化中国象棋游戏，拥有智能 AI 对手、流畅的动画效果和精美的用户界面。
 
-![Screenshot](screenshot.png) *(Note: Please replace with an actual screenshot)*
+![截图](screenshot.png) *(注：请替换为实际截图)*
 
-## Features
+## 核心功能
 
-### 🧠 Smart AI Opponent
-- **Advanced Engine**: Uses Minimax algorithm with Alpha-Beta pruning.
-- **Dynamic Evaluation**: Assesses board positions based on material, piece activity, and game phases (Opening/Midgame/Endgame).
-- **Opening Book**: Incorporates classic openings (Central Cannon, Screen Horse, Elephant, etc.) for varied gameplay.
-- **Search Optimization**: Includes Move Ordering (MVV-LVA) and Quiescence Search to prevent the horizon effect.
-- **Difficulty Levels**:
-  - **Easy**: 30% chance to use opening book, lower search depth.
-  - **Medium**: 70% chance to use opening book, balanced depth.
-  - **Hard**: 100% opening book usage, deeper search with full optimization.
+### 🧠 智能 AI 对手
+- **强大的引擎**: 使用带有 Alpha-Beta 剪枝的 Minimax 算法。
+- **动态评估**: 根据子力价值、棋子位置和游戏阶段（开局/中局/残局）实时评估局势。
+- **开局库**: 内置经典开局（中炮、屏风马、飞相局、顺手炮等），避免开局单一。
+- **搜索优化**: 引入走法排序 (MVV-LVA) 和静态搜索 (Quiescence Search) 以解决地平线效应，防止 AI 误判送子。
+- **难度分级**:
+  - **简单**: 30% 概率使用开局库，搜索深度较浅。
+  - **中等**: 70% 概率使用开局库，平衡的搜索深度。
+  - **困难**: 100% 使用开局库，深度搜索并开启全部优化。
 
-### 🎨 Modern UI & Experience
-- **Visuals**: Dark theme with wood-texture board, piece shadows, and high-contrast colors.
-- **Animations**: Smooth piece movement and capture animations.
-- **Feedback**: "AI Thinking..." indicator, valid move highlights, and last move markers.
-- **Language Support**: Toggle between English and Chinese (中文) at any time.
-- **Side Selection**: Choose to play as Red (First) or Black (Second).
+### 🎨 现代 UI 与体验
+- **视觉风格**: 深色护眼主题，木纹棋盘背景，带有阴影和高对比度的棋子。
+- **流畅动画**: 棋子移动和吃子均有平滑的动画效果。
+- **交互反馈**: "AI 思考中..." 动态提示、合法落子点高亮、上一步移动标记。
+- **多语言支持**: 随时切换中文和英文界面。
+- **阵营选择**: 支持选择执红（先行）或执黑（后行）。
 
-### ⚖️ Robust Game Rules
-- **Victory Conditions**: Checkmate (Jiangjun) and Stalemate (Kunbi) detection.
-- **Draw Rules**: 3-fold repetition detection to prevent infinite loops.
-- **Move Validation**: Full implementation of Xiangqi movement rules, including blocking legs (Ma) and eyes (Xiang).
+### ⚖️ 严谨的游戏规则
+- **胜负判定**: 支持绝杀（将军死）和困毙（无子可动）检测。
+- **和棋规则**: 实现了 3 次重复局面检测，防止长捉/长打导致的无限循环。
+- **走法校验**: 完整实现中国象棋走法规则，包括蹩马腿、塞象眼等。
 
-## Getting Started
+## 快速开始
 
-### Prerequisites
+### 环境要求
 - Python 3.6+
 - Pygame
 
-### Installation
+### 安装步骤
 
-1.  Clone the repository:
+1.  克隆项目：
     ```bash
     git clone https://github.com/yourusername/xiangqiGame.git
     cd xiangqiGame
     ```
 
-2.  Install dependencies:
+2.  安装依赖：
     ```bash
     pip install -r requirements.txt
     ```
 
-### How to Run
+### 运行游戏
 
-**Windows (Recommended):**
-Double-click `start_game.bat` to automatically install dependencies and launch the game.
+**Windows 用户 (推荐):**
+直接双击 `start_game.bat`，它会自动安装依赖并启动游戏。
 
-**Manual Launch:**
+**手动启动:**
 ```bash
 python main.py
 ```
 
-## Controls
+## 操作指南
 
-- **Mouse Left Click**: Select and move pieces.
-- **UI Buttons**:
-  - **Restart**: Reset the board.
-  - **Undo**: Revert the last move (undoes both AI and player moves in PvAI mode).
-  - **Language**: Switch interface language.
-  - **Side**: Switch player side (Red/Black).
+- **鼠标左键**: 选择和移动棋子。
+- **UI 按钮**:
+  - **重新开始**: 重置棋盘。
+  - **悔棋**: 撤销上一步操作（在人机模式下会同时撤销 AI 和玩家的一步）。
+  - **语言**: 切换界面语言 (中/英)。
+  - **执棋**: 切换玩家阵营 (红/黑)。
 
-## Development Log
+## 开发日志
 
-For a detailed history of changes and implementations, please refer to the [Development Log](DEV_LOG.md).
+关于详细的功能实现历史和技术细节，请参阅 [开发日志 (DEV_LOG.md)](DEV_LOG.md)。
 
-## License
+## 许可证
 
-This project is open-source and available under the MIT License.
+本项目开源并遵循 MIT 许可证。
